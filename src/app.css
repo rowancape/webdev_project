@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+@plugin 'tailwind-scrollbar';
+
+@theme {
+  /* Carbon fiber */
+  --color-dark: oklch(30.118% 0 none);
+  --color-dark-50: oklch(43.128% 0 none);
+  --color-dark-100: oklch(42.024% 0 none);
+  --color-dark-200: oklch(39.042% 0 none);
+  --color-dark-300: oklch(36.002% 0 none);
+  --color-dark-400: oklch(33.289% 0 none);
+  --color-dark-500: oklch(30.118% 0 none);
+  --color-dark-600: oklch(26.862% 0 none);
+  --color-dark-700: oklch(23.929% 0 none);
+  --color-dark-800: oklch(20.463% 0 none);
+  --color-dark-900: oklch(16.842% 0 none);
+  --color-dark-950: oklch(14.958% 0 none);
+
+  /* Spider silk */
+  --color-light: oklch(89.143% 0 none);
+  --color-light-50: oklch(99.405% 0 none);
+  --color-light-100: oklch(98.51% 0 none);
+  --color-light-200: oklch(96.115% 0 none);
+  --color-light-300: oklch(93.705% 0 none);
+  --color-light-400: oklch(91.583% 0 none);
+  --color-light-500: oklch(89.143% 0 none);
+  --color-light-600: oklch(86.686% 0 none);
+  --color-light-700: oklch(84.522% 0 none);
+  --color-light-800: oklch(82.032% 0 none);
+  --color-light-900: oklch(79.522% 0 none);
+  --color-light-950: oklch(78.576% 0 none);
+
+  /* Voldemort algae */
+  --color-accent: oklch(73.927% 0.05509 124.17);
+  --color-accent-50: oklch(98.677% 0.00283 128.49);
+  --color-accent-100: oklch(96.021% 0.00855 128.56);
+  --color-accent-200: oklch(90.509% 0.01951 122.86);
+  --color-accent-300: oklch(85.157% 0.03108 123.36);
+  --color-accent-400: oklch(79.423% 0.04297 123.77);
+  --color-accent-500: oklch(73.927% 0.05509 124.17);
+  --color-accent-600: oklch(68.357% 0.06739 124.62);
+  --color-accent-700: oklch(61.436% 0.06876 124.86);
+  --color-accent-800: oklch(53.697% 0.0588 124.77);
+  --color-accent-900: oklch(45.306% 0.04848 124.65);
+  --color-accent-950: oklch(41.194% 0.04285 123.77);
+}
+
+@layer base {
+
+  *,
+  *::after,
+  *::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Manrope', Courier, monospace;
+    color: var(--color-light);
+  }
+
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    background-color: var(--color-dark);
+    display: flex;
+    flex-direction: column;
+  }
+}
